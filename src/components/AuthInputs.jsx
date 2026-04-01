@@ -1,30 +1,6 @@
 import { useState } from 'react';
-import { styled } from 'styled-components';
 import Input from './Input.jsx';
 
-const ControlContainer = styled.div`
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  margin-bottom: 1.5rem;
-  `;
-
-
-
-const ButtonStyled = styled.button`
-  padding: 1rem 2rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  border-radius: 0.25rem;
-  color: #1f2937;
-  background-color: #f0b322;
-  border-radius: 6px;
-  border: none;
-
-  &:hover {
-  background-color: #f0920e;
-  }
-  `;
 
 export default function AuthInputs() {
   const [enteredEmail, setEnteredEmail] = useState('');
