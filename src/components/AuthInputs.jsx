@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import Input from './Input.jsx';
-
+import Button from './Button.jsx';
 
 export default function AuthInputs() {
   const [enteredEmail, setEnteredEmail] = useState('');
@@ -24,8 +24,8 @@ export default function AuthInputs() {
   const passwordNotValid = submitted && enteredPassword.trim().length < 6;
 
   return (
-    <div id="auth-inputs">
-      <ControlContainer>
+    <div id="auth-inputs" className='w-full max-w-sm p-8 mx-auto rounded shadow-md bg-linear-to-b from-stone-700 to-stone-800'>
+      <div className='felx felx-col gap-2 mb-6'>
 
         <Input
           label="Email"
@@ -44,12 +44,12 @@ export default function AuthInputs() {
           }
         />
 
-      </ControlContainer>
-      <div className="actions">
-        <button type="button" className="text-button">
+      </div>
+      <div className="flex justify-end gap-4">
+        <button type="button" className="text-amber-400 hover:text-amber-500">
           Create a new account
         </button>
-        <ButtonStyled onClick={handleLogin}>Sign In</ButtonStyled>
+        <Button onClick={handleLogin}>Sign In</Button>
       </div>
     </div>
   );
